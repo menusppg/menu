@@ -1,0 +1,33 @@
+{
+    "2026-12-01": {
+        "title": "Makan Bergizi Gratis",
+        "carbohydrate": "Nasi Daun Jeruk",
+        "animalProtein": "Udang Saus Tiram",
+        "plantProtein": "Tempe gr Lengkuas",
+        "vegetable": "Mixed Veggie",
+        "fruit": "Kelengkeng",
+        "nutrition": {
+            "energy": {
+                "small": "389.42",
+                "large": "706.04"
+            },
+            "protein": {
+                "small": "11.75",
+                "large": "20.56"
+            },
+            "fat": {
+                "small": "14.85",
+                "large": "23.71"
+            },
+            "carbohydrate": {
+                "small": "58.77",
+                "large": "110.3"
+            },
+            "fiber": {
+                "small": "2.35",
+                "large": "3.43"
+            }
+        },
+        "updated": "01 Desember 2026 pukul 04.46"
+    }
+}
