@@ -1,0 +1,33 @@
+{
+    "2026-11-30": {
+        "title": "Makan Bergizi Gratis",
+        "carbohydrate": "Nasi Liwet",
+        "animalProtein": "Ayam Goreng Ketumbar",
+        "plantProtein": "Tahu Semur",
+        "vegetable": "Tumis Labu Wortel",
+        "fruit": "Melon",
+        "nutrition": {
+            "energy": {
+                "small": "395.56",
+                "large": "694.15"
+            },
+            "protein": {
+                "small": "12.68",
+                "large": "20.73"
+            },
+            "fat": {
+                "small": "16.04",
+                "large": "24.55"
+            },
+            "carbohydrate": {
+                "small": "56.01",
+                "large": "104.94"
+            },
+            "fiber": {
+                "small": "4.57",
+                "large": "4.81"
+            }
+        },
+        "updated": "30 November 2026 pukul 12.07"
+    }
+}
