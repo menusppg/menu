@@ -1,0 +1,33 @@
+{
+    "2026-12-03": {
+        "title": "Makan Bergizi Gratis",
+        "carbohydrate": "Nasi Daun Jeruk",
+        "animalProtein": "Telur Bb Bali",
+        "plantProtein": "Tempe Mendoan",
+        "vegetable": "Tumis Putren Wortel",
+        "fruit": "Jeruk Medan",
+        "nutrition": {
+            "energy": {
+                "small": "452.67",
+                "large": "749.7"
+            },
+            "protein": {
+                "small": "14.31",
+                "large": "21.16"
+            },
+            "fat": {
+                "small": "16.84",
+                "large": "24.48"
+            },
+            "carbohydrate": {
+                "small": "66.18",
+                "large": "116.37"
+            },
+            "fiber": {
+                "small": "4.56",
+                "large": "5.23"
+            }
+        },
+        "updated": "03 Desember 2026 pukul 13.43"
+    }
+}
