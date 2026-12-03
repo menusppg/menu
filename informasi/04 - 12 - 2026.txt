@@ -1,0 +1,33 @@
+{
+    "2026-12-04": {
+        "title": "Makan Bergizi Gratis",
+        "carbohydrate": "Nasi",
+        "animalProtein": "Beef Chicken Patty",
+        "plantProtein": "Tahu Popcorn",
+        "vegetable": "Timun, Tomat, Selada",
+        "fruit": "Pisang",
+        "nutrition": {
+            "energy": {
+                "small": "429.41",
+                "large": "745.88"
+            },
+            "protein": {
+                "small": "11.58",
+                "large": "58.84"
+            },
+            "fat": {
+                "small": "13.82",
+                "large": "75.91"
+            },
+            "carbohydrate": {
+                "small": "78.16",
+                "large": "283.02"
+            },
+            "fiber": {
+                "small": "3.11",
+                "large": "5.82"
+            }
+        },
+        "updated": "04 Desember 2026 pukul 05.56"
+    }
+}
