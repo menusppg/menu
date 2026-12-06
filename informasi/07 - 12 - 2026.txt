@@ -1,0 +1,33 @@
+{
+    "2026-12-07": {
+        "title": "Makan Bergizi Gratis",
+        "carbohydrate": "Nasi",
+        "animalProtein": "Ayam Chilli Padi",
+        "plantProtein": "Tumis Tahu",
+        "vegetable": "Kapau Kol Kacang Panjang",
+        "fruit": "Semangka",
+        "nutrition": {
+            "energy": {
+                "small": "382.77",
+                "large": "738.18"
+            },
+            "protein": {
+                "small": "12.37",
+                "large": "21.23"
+            },
+            "fat": {
+                "small": "15.63",
+                "large": "27"
+            },
+            "carbohydrate": {
+                "small": "54.32",
+                "large": "110.21"
+            },
+            "fiber": {
+                "small": "1.25",
+                "large": "1.52"
+            }
+        },
+        "updated": "07 Desember 2026 pukul 04.52"
+    }
+}
