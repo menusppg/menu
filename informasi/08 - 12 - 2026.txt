@@ -1,0 +1,33 @@
+{
+    "2026-12-08": {
+        "title": "Makan Bergizi Gratis",
+        "carbohydrate": "Nasi Daun Jeruk",
+        "animalProtein": "Telur Bumbu Kuning",
+        "plantProtein": "Tempe Stik Katsu",
+        "vegetable": "Oseng Kuning Kol Wortel",
+        "fruit": "Kelengkeng",
+        "nutrition": {
+            "energy": {
+                "small": "394.4",
+                "large": "758.31"
+            },
+            "protein": {
+                "small": "13.92",
+                "large": "23.16"
+            },
+            "fat": {
+                "small": "14.86",
+                "large": "27.68"
+            },
+            "carbohydrate": {
+                "small": "55.72",
+                "large": "109.87"
+            },
+            "fiber": {
+                "small": "2.15",
+                "large": "2.2"
+            }
+        },
+        "updated": "08 Desember 2026 pukul 04.30"
+    }
+}
