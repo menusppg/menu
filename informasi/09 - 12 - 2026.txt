@@ -1,0 +1,33 @@
+{
+    "2026-12-09": {
+        "title": "Makan Bergizi Gratis",
+        "carbohydrate": "Nasi",
+        "animalProtein": "Ayam BBQ",
+        "plantProtein": "Perkedel Tahu",
+        "vegetable": "Acar Kuning",
+        "fruit": "Melon",
+        "nutrition": {
+            "energy": {
+                "small": "325.25",
+                "large": "733.68"
+            },
+            "protein": {
+                "small": "10.83",
+                "large": "22.79"
+            },
+            "fat": {
+                "small": "11.82",
+                "large": "28.73"
+            },
+            "carbohydrate": {
+                "small": "46.58",
+                "large": "104.64"
+            },
+            "fiber": {
+                "small": "1.43",
+                "large": "1.72"
+            }
+        },
+        "updated": "09 Desember 2026 pukul 06.12"
+    }
+}
