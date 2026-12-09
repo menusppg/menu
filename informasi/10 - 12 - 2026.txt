@@ -1,0 +1,33 @@
+{
+    "2026-12-10": {
+        "title": "Makan Bergizi Gratis",
+        "carbohydrate": "Nasi Putih",
+        "animalProtein": "Ikan Tuna Sarden",
+        "plantProtein": "Tempe Orek",
+        "vegetable": "Cah Sawi Putih Garlic",
+        "fruit": "Pisang ambon",
+        "nutrition": {
+            "energy": {
+                "small": "376.88",
+                "large": "795.64"
+            },
+            "protein": {
+                "small": "12.13",
+                "large": "23.14"
+            },
+            "fat": {
+                "small": "15.65",
+                "large": "24.2"
+            },
+            "carbohydrate": {
+                "small": "60.08",
+                "large": "134.11"
+            },
+            "fiber": {
+                "small": "3.38",
+                "large": "4.37"
+            }
+        },
+        "updated": "10 Desember 2026 pukul 05.55"
+    }
+}
