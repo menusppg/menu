@@ -1,0 +1,33 @@
+{
+    "2026-12-14": {
+        "title": "Makan Bergizi Gratis",
+        "carbohydrate": "Nasi Putih",
+        "animalProtein": "Ayam Geprek",
+        "plantProtein": "Tahu Bacem",
+        "vegetable": "Tumis Timun Wortel",
+        "fruit": "Kelengkeng",
+        "nutrition": {
+            "energy": {
+                "small": "364.58",
+                "large": "696.69"
+            },
+            "protein": {
+                "small": "12.71",
+                "large": "22.04"
+            },
+            "fat": {
+                "small": "15.45",
+                "large": "22.97"
+            },
+            "carbohydrate": {
+                "small": "51.55",
+                "large": "110.18"
+            },
+            "fiber": {
+                "small": "1.15",
+                "large": "1.56"
+            }
+        },
+        "updated": "14 Desember 2026 pukul 05.59"
+    }
+}
